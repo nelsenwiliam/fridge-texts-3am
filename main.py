@@ -7,8 +7,8 @@ would send its owner at 3am. Pure standard library, deterministic.
 import os
 
 LINE = (
-    "u up? you've opened me 3 times hoping new food spawned. "
-    "it hasn't. just me, the same yogurt, and your life choices."
+    "u up? stop swiping me like a dating app. no new matches — "
+    "same cheese, same eggs, and you're still going home with the pickle."
 )
 
 
