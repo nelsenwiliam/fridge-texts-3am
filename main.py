@@ -1,0 +1,23 @@
+"""The Fridge Texts at 3AM.
+
+Writes one short line to /output/entry.txt: the text message a fridge
+would send its owner at 3am. Pure standard library, deterministic.
+"""
+
+import os
+
+LINE = (
+    "u up? you've opened me 3 times hoping new food spawned. "
+    "it hasn't. just me, the same yogurt, and your life choices."
+)
+
+
+def main() -> None:
+    assert 1 <= len(LINE) <= 160, len(LINE)
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
